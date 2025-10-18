@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cars des voitures</title>
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+      <header>
+        <h1 class="logo">Auto<span>Deal</span></h1>
+        <nav id="bu">
+            <ul class="liens">
+                <li><i class="fa fa-house"></i><a href="../index.html">Home</a></li>
+                <li><i class="fa-solid fa-car"></i><a href="#">Cars</a></li>
+                <li><i class="fa-solid fa-bag-shopping"></i><a href="../html/carte.html">Cart</a></li>
+                <li><i class="fa-solid fa-phone"></i><a href="#cont">contact</a></li> 
+                <li><a href="../html/carte.html"  class="panier" id="btnpanier">🛒<span id="cartcount"><sup>0</sup> </span></a></li>
+                
+            </ul>
+               <div class="menu-to" id="menu-to">&#9776;</div>
+        </nav>
+    </header> 
+<main>
+  <h1>Nos Voitures Disponibles 🚗</h1>
+  <!-- Filtres -->
+  <div class="filters" id="filters">
+    <button data-category="all">Toutes</button>
+    <button data-category="SUV">SUV</button>
+    <button data-category="Sedan">Berlines</button>
+    <button data-category="Truck">Camionnettes</button>
+    <button data-category="Sports Car">Sportives</button>
+    <button data-category="Coupe">Coupés</button>
+    <button data-category="Hatchback">Compactes</button>
+    <button data-category="Minivan">Minivans</button>
+    <button data-category="Electric">Électriques</button>
+  </div>
+  <!-- <div class="modal" id="cart-modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <p id="cart-total"></p>
+    </div>
+  </div> -->
+
+  <!-- Grille Catalogue -->
+  <div id="catalogue" class="grid"></div>
+ 
+</main>
+
+<!-- pour le footer -->
+ <section class="foot" id="cont">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+
+      <div class="contact-box">
+ <i class="fa-solid fa-phone-volume"></i>
+        <h3>Phone</h3>
+        <p>683089657</p>
+        <p>690963568</p>
+      </div>
+
+      <div class="contact-box">
+        <i class="fa-solid fa-envelope"></i>
+        <h3>Address</h3>
+        <p>mbemhenrinelson@gmail.com</p>
+        <p>Nyalla pays-Bas</p>
+      </div>
+
+      <div class="contact-box">
+        <i class="fa-solid fa-clock"></i>
+        <h3>Hours</h3>
+        <p>Mon-Fri: 9AM-8PM<br>Sat: 9AM-6PM<br>Sun: 12PM-5PM</p>
+      </div>
+
+    </div>
+  </section>
+<script src="../js/cart.js" type="module"></script>
+</body>
+</html>

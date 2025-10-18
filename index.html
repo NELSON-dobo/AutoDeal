@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar Responsive</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- <link rel="stylesheet" hrefz="fonts/bootstrap.min.css">
+  <link rel="stylesheet" href="fonts/all.min.css"> -->
+</head>
+<body>
+
+<!-- navbar -->
+<header>
+  <nav class="navbar">
+    <div class="logo">Auto<span>Deal</span></div>
+    <ul class="nav-links" id="nav-links">
+      <li><i class="fa fa-house"></i> <a href="#accueil">Home</a></li>
+      <li><i class="fa-solid fa-car"></i><a href="./html/cart.html">Cars</a></li>
+      <li><i class="fa-solid fa-bag-shopping"></i><a href="./html/carte.html">cart</a></li>
+      <li><i class="fa-solid fa-phone"></i><a href="#cont">Contact</a></li>
+      <div  class="panier">🛒</div>
+    </ul>
+    <div class="burger" id="burger"> ☰</div>
+  </nav>
+</header>
+<!-- pour la video -->
+<section class="video-background">
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="image/WhatsApp Vidéo 2025-09-10 à 12.45.02_d90d222a.mp4" type="video/mp4">
+    </video>
+    <!-- pour rendre la video sombre -->
+         <div class="overlay"></div>
+    <!-- texte au dessus -->
+     <div class="video-content">
+          <h2 class="title">Find Your Dream Car Today</h2>
+          <p>Discover premium vehicles with umatched quality and exceptional service Your perfect car is just one click awy</p> 
+        <button class="bt"><a href="./html/cart.html">Browse Our Collection</a></button>
+     </div>
+</section>
+<!-- pour afficher le voiture -->
+ <section>
+    <h2>Featured</h2>
+    <div class="list" id="list"></div>
+ </section>
+
+
+<!-- pour le footer -->
+ <section class="foot" id="cont">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+
+      <div class="contact-box">
+       <!-- <i class="bi bi-telephone"></i> -->
+        <h3><i class="fa-solid fa-phone-volume"></i> <br>Phone</h3>
+        <span>683089657</span><br>
+        <span>690963568</span>
+      </div>
+
+      <div class="contact-box">
+        <!-- <i class="bi bi-geo-fill"></i> -->
+  
+        <h3><i class="fa-solid fa-envelope"></i><br>Address</h3>
+        <span>mbemhenrinelson@gmail.com</span><br>
+        <span>Nyalla pays-bas</span>
+      </div>
+
+      <div class="contact-box">
+        <!-- <i class="bi bi-clock"></i> -->
+        <h3><i class="fa-solid fa-clock"></i><br>Hours</h3>
+        <span>Mon-Fri: 9AM-8PM</span><br>
+        <span>sat: 9AM-6PM </span><br>
+        <span>sun: 12PM-5PM</span>
+      </div>
+
+    </div>
+  </section>
+<script src="script.js" type="module"></script>
+<script src="/js/all.min.js"></script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
