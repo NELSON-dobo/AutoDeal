@@ -9,25 +9,42 @@ header{
     align-items: center;
     margin-bottom: 20px;
 }
-.cart-container{
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
+h1{
+    color: orangered;
 }
-#cart-item{
+a{
+    text-decoration: none;
+}
+.btn{
+    color: rgb(252, 71, 6);
+    font-size: 18px;
+}
+.cart-container{
+    gap: 30px;
+    display:grid; 
+    grid-template-columns: repeat(3,  1fr);
+    margin-left: 70px;
+    justify-content: center;
+}
+/* #cart-item{
     display: flex;
     align-items: center;
     background-color: white;
     padding: 10px;
     border-radius: 8px;
-}
-#cart-item img{
+}*/
+/* #cart-item img{ 
     width: 100px;
     border-radius: 8px;
     margin-right: 15px;
+} */
+#cart-total{
+    color: blue;
 }
-.info{
-    flex: 1;
+button.btn-supprimer{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
 }
 .btn-supprimer{
     background: red;
